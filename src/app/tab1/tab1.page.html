@@ -1,0 +1,132 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Beranda Toko</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="ion-padding">
+    <h2 style="font-weight: bold; color: var(--ion-color-primary);">Produk Unggulan</h2>
+    <p>Silakan centang produk untuk dimasukkan ke dalam Wishlist Anda.</p>
+  </div>
+
+  <ion-list lines="inset">
+    
+    <ion-item>
+      <ion-icon slot="start" name="laptop-outline" color="primary"></ion-icon>
+      <ion-label>
+        <h3>Laptop Gaming ASUS ROG</h3>
+        <p>Kategori: Elektronik</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 18.500.000</p>
+        <ion-badge color="success">Stok: 5</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="shirt-outline" color="secondary"></ion-icon>
+      <ion-label>
+        <h3>Kemeja Flanel Premium</h3>
+        <p>Kategori: Pakaian</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 250.000</p>
+        <ion-badge color="success">Stok: 24</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="watch-outline" color="tertiary"></ion-icon>
+      <ion-label>
+        <h3>Smartwatch Series 7</h3>
+        <p>Kategori: Aksesoris</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 4.200.000</p>
+        <ion-badge color="warning">Stok: 2</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="footsteps-outline" color="success"></ion-icon>
+      <ion-label>
+        <h3>Sepatu Running Pro</h3>
+        <p>Kategori: Olahraga</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 850.000</p>
+        <ion-badge color="success">Stok: 15</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="book-outline" color="warning"></ion-icon>
+      <ion-label>
+        <h3>Buku Pemrograman Mobile</h3>
+        <p>Kategori: Buku</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 120.000</p>
+        <ion-badge color="success">Stok: 40</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="headset-outline" color="danger"></ion-icon>
+      <ion-label>
+        <h3>Wireless Headphone ANC</h3>
+        <p>Kategori: Elektronik</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 1.500.000</p>
+        <ion-badge color="danger">Stok Habis</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger" [disabled]="true"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="glasses-outline" color="primary"></ion-icon>
+      <ion-label>
+        <h3>Kacamata Anti Radiasi</h3>
+        <p>Kategori: Aksesoris</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 175.000</p>
+        <ion-badge color="success">Stok: 12</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="cafe-outline" color="secondary"></ion-icon>
+      <ion-label>
+        <h3>Tumbler Stainless Thermos</h3>
+        <p>Kategori: Rumah Tangga</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 210.000</p>
+        <ion-badge color="success">Stok: 19</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="briefcase-outline" color="dark"></ion-icon>
+      <ion-label>
+        <h3>Tas Ransel Kerja Waterproof</h3>
+        <p>Kategori: Aksesoris</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 450.000</p>
+        <ion-badge color="success">Stok: 8</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="game-controller-outline" color="tertiary"></ion-icon>
+      <ion-label>
+        <h3>Console Game Handheld</h3>
+        <p>Kategori: Elektronik</p>
+        <p style="color: var(--ion-color-success); font-weight: bold;">Rp 3.100.000</p>
+        <ion-badge color="success">Stok: 4</ion-badge>
+      </ion-label>
+      <ion-checkbox slot="end" color="danger"></ion-checkbox>
+    </ion-item>
+
+  </ion-list>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar color="light" class="ion-text-center">
+    <ion-note>UAS Mobile © E-Commerce App</ion-note>
+  </ion-toolbar>
+</ion-footer>
